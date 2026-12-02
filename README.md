@@ -42,10 +42,13 @@ I lead engineering delivery at **TransIT**, previously worked as a **Senior Cons
 ![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square)
 ![Angular](https://img.shields.io/badge/Angular-A51638?style=flat-square&logo=angular&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-B45309?style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-397B20?style=flat-square&logo=springboot&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-196EA7?style=flat-square&logo=docker&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-9D2632?style=flat-square)
 ![Oracle IAM](https://img.shields.io/badge/Oracle%20IAM-B93728?style=flat-square)
 
+**Java backend** · Spring Boot microservices, REST APIs, Hibernate, Spring Data JPA  
+**Messaging** · Apache Kafka, RabbitMQ  
 **Architecture and delivery** · Microservices, Clean Architecture, distributed systems, Azure DevOps, Kubernetes, CI/CD  
 **Data and identity** · PostgreSQL, Oracle Database, Oracle Identity Manager, Oracle Access Manager, Oracle Adaptive Access Manager
 
