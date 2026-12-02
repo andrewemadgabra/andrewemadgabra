@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="330" viewBox="0 0 1080 330" role="img" aria-labelledby="title desc">
+  <title id="title">Andrew Emad Gabra</title>
+  <desc id="desc">Technical Lead. .NET, Azure, and enterprise integration.</desc>
+  <defs>
+    <linearGradient id="canvas" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#091423"/><stop offset="1" stop-color="#163A46"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#A8D6D4" stroke-opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="1078" height="328" rx="24" fill="url(#canvas)" stroke="#3B6272" stroke-width="2"/>
+  <rect x="645" y="24" width="400" height="282" rx="20" fill="url(#grid)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M651 82h83l75 76h104l93-92" stroke="#CFF66D" stroke-width="4"/>
+    <path d="M647 272h94l91-91h91l92 91" stroke="#53D9D2" stroke-width="4"/>
+    <path d="M711 39v74l84 85v92" stroke="#7B9FF7" stroke-width="3"/>
+    <path d="M674 212h75l81-80h102l65 63h43" stroke="#779EA8" stroke-width="2" stroke-dasharray="4 7"/>
+  </g>
+  <g fill="#102B38" stroke-width="4">
+    <circle cx="809" cy="158" r="10" stroke="#CFF66D"/>
+    <circle cx="913" cy="158" r="8" stroke="#CFF66D"/>
+    <circle cx="832" cy="181" r="9" stroke="#53D9D2"/>
+    <circle cx="741" cy="272" r="7" stroke="#53D9D2"/>
+    <circle cx="795" cy="198" r="7" stroke="#7B9FF7"/>
+  </g>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="58" y="86" fill="#CFF66D" font-size="21" font-weight="700" letter-spacing="3">TECHNICAL LEAD</text>
+    <text x="54" y="163" fill="#F2F8FF" font-size="65" font-weight="750">Andrew Emad</text>
+    <text x="54" y="226" fill="#F2F8FF" font-size="65" font-weight="750">Gabra</text>
+    <text x="58" y="276" fill="#AFD3E0" font-size="25" font-weight="550">.NET · Azure · Enterprise Integration</text>
+  </g>
+</svg>
